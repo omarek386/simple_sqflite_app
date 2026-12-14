@@ -1,6 +1,6 @@
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:21384A,50:396685,100:79ADAD&height=210&section=header&text=Simple%20SQFlite%20App&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Flutter%20SQLite%20CRUD%20Notes%20App%20%E2%80%A2%20BLoC%20Cubit&descSize=16&descAlignY=62&descColor=E6F2F2"
+    src="assets/banner.svg"
     alt="Simple SQFlite App Header Banner"
   />
 </p>
@@ -220,7 +220,7 @@ Existing application screenshots from the repository:
 
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:79ADAD,50:396685,100:21384A&height=110&section=footer&text=Omar%20Khalifa%20%E2%80%A2%20omarkhalifa.me&fontSize=15&fontColor=ffffff&fontAlignY=68"
+    src="assets/footer.svg"
     alt="Omar Khalifa Footer Banner"
   />
 </p>
